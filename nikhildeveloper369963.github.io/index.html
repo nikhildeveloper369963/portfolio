@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Websites for Coaching Institutes in Chennai — Nikhil Sharma</title>
+<meta name="description" content="Fast, mobile-friendly websites for coaching institutes in Chennai, with an enquiry form and WhatsApp button. Preview before you pay the balance. From ₹8,000.">
+<meta property="og:title" content="Websites for coaching institutes that bring in admission enquiries">
+<meta property="og:description" content="Fast, mobile-friendly websites with enquiry forms and WhatsApp buttons. Based in Chennai. Preview before you pay the balance.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%231d4ed8%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22700%22%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== Same brand tokens as the résumé site (search for CONFIG in the HTML too) ===== */
+  :root{
+    --bg:#ffffff; --bg-soft:#f6f8fb; --ink:#0f172a; --muted:#5b6475;
+    --line:#e5e9f0; --accent:#1d4ed8; --accent-soft:#e8efff; --wa:#15803d;
+    --radius:14px; --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  section,header{scroll-margin-top:64px}
+  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  :focus-visible{outline:3px solid #93b4ff;outline-offset:2px;border-radius:6px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  section{padding:72px 0}
+  section.soft{background:var(--bg-soft)}
+  h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;letter-spacing:-.02em;max-width:820px}
+  h2{font-size:clamp(1.5rem,3vw,1.9rem);letter-spacing:-.01em;margin-bottom:8px;line-height:1.25}
+  h3{font-size:1.08rem;line-height:1.35}
+  .eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  .lead{color:var(--muted);font-size:1.08rem;max-width:640px;margin-top:16px}
+  .sub{color:var(--muted);margin-bottom:32px;max-width:640px}
+  .skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;border-radius:8px;z-index:50}
+  .skip:focus{left:8px}
+
+  /* nav — links scroll sideways on phones, never hidden */
+  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+  .brand{font-weight:700;color:var(--ink);flex-shrink:0}
+  .brand span{color:var(--accent)}
+  .links{display:flex;gap:22px;font-size:.93rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .links::-webkit-scrollbar{display:none}
+  .links a{color:var(--muted);padding:6px 0}
+  .links a:hover{color:var(--ink);text-decoration:none}
+  @media(max-width:720px){.links{gap:16px;font-size:.88rem}}
+
+  /* buttons */
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:46px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--ink);background:#fff;font-family:inherit;cursor:pointer;transition:.15s}
+  .btn:hover{text-decoration:none;border-color:#c9d2e0}
+  @media (prefers-reduced-motion:no-preference){.btn:hover{transform:translateY(-1px)}}
+  .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .btn.primary:hover{background:#1e40af}
+  .btn.wa{background:var(--wa);color:#fff;border-color:var(--wa)}
+  .btn.wa:hover{background:#166534}
+  .btn svg{width:18px;height:18px;fill:currentColor;flex-shrink:0}
+  @media(max-width:480px){.hero .btns .btn{flex:1 1 100%}}
+
+  /* hero */
+  .hero{padding:80px 0 64px}
+  .loc{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;color:var(--muted);background:var(--bg-soft);border:1px solid var(--line);padding:6px 12px;border-radius:999px;margin-bottom:20px}
+  .dot{width:8px;height:8px;border-radius:50%;background:#16a34a}
+  .trust{margin-top:22px;font-size:.9rem;color:var(--muted)}
+  .checks{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;color:#334155;font-size:.95rem}
+  .checks li::before{content:"✓";color:var(--wa);font-weight:700;margin-right:8px}
+
+  /* cards */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px}
+  .card p{color:#334155;font-size:.95rem}
+  .badge{align-self:flex-start;font-size:.75rem;font-weight:600;background:#fef3c7;color:#92400e;padding:4px 10px;border-radius:999px}
+  .badge.blue{background:var(--accent);color:#fff}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+  .tag{font-size:.76rem;background:var(--accent-soft);color:#1e3a8a;padding:4px 9px;border-radius:6px}
+
+  /* featured case study */
+  .feature{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;padding:28px;margin-bottom:18px}
+  @media(max-width:820px){.feature{grid-template-columns:1fr;padding:22px}}
+  .shot{border-radius:12px;background:#eef2f9;display:flex;align-items:center;justify-content:center;padding:20px;min-width:0}
+  .shot img{display:block;width:100%;max-width:240px;height:auto;border-radius:22px;border:6px solid #0f172a;box-shadow:0 10px 30px rgba(15,23,42,.18)}
+  .story{display:flex;flex-direction:column;gap:12px}
+  .story h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:4px}
+  .story ul{padding-left:18px;color:#334155;font-size:.95rem}
+  .story li{margin:3px 0}
+  .feature .btns{margin-top:6px}
+
+  /* pricing */
+  .prices{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media(max-width:960px){.prices{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.prices{grid-template-columns:1fr}}
+  .price{position:relative}
+  .price.pop{border:2px solid var(--accent);box-shadow:0 8px 24px rgba(29,78,216,.10)}
+  .amount{font-size:1.6rem;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+  .amount small{font-size:.85rem;font-weight:500;color:var(--muted)}
+  .from{font-size:.82rem;color:var(--muted);margin-bottom:-8px}
+  .price ul{list-style:none;color:#334155;font-size:.92rem}
+  .price li{padding:5px 0;border-top:1px solid var(--line)}
+  .price li:first-child{border-top:none}
+  .own{margin-top:22px;background:#ecfdf3;border:1px solid #bbf7d0;color:#14532d;border-radius:var(--radius);padding:16px 20px;font-weight:500}
+
+  /* process */
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+  @media(max-width:860px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.steps{grid-template-columns:1fr}}
+  .steps li{counter-increment:s}
+  .steps .num{width:34px;height:34px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:flex;align-items:center;justify-content:center}
+  .steps .num::before{content:counter(s)}
+  .pay{margin-top:22px;color:#334155}
+
+  /* AI services */
+  .ai{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:820px){.ai{grid-template-columns:1fr}}
+
+  /* FAQ */
+  .faq{max-width:760px}
+  .faq details{border-top:1px solid var(--line);padding:16px 0}
+  .faq details:last-child{border-bottom:1px solid var(--line)}
+  .faq summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}
+  .faq details[open] summary::after{content:"−"}
+  .faq p{color:#334155;margin-top:8px}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  @media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
+  form{display:flex;flex-direction:column;gap:14px}
+  label{font-size:.9rem;font-weight:600;display:flex;flex-direction:column;gap:6px}
+  input{font:inherit;font-weight:400;padding:12px 14px;border:1px solid #c9d2e0;border-radius:10px;background:#fff;color:var(--ink);min-height:46px}
+  input:focus{border-color:var(--accent);outline:3px solid #c7d7fe;outline-offset:0}
+  .hint{font-size:.85rem;color:var(--muted)}
+  .field-error{font-size:.85rem;font-weight:500;color:#b91c1c;min-height:0}
+  .field-error:empty{display:none}
+  input[aria-invalid="true"]{border-color:#b91c1c}
+
+  footer{border-top:1px solid var(--line);padding:24px 0 90px;color:var(--muted);font-size:.85rem;text-align:center}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.18);z-index:20}
+  .wa-float svg{width:28px;height:28px;fill:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a href="#top" class="brand">Nikhil<span>.</span></a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#ai">AI Services</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="loc"><span class="dot" aria-hidden="true"></span>Based in Chennai · Websites for coaching institutes</div>
+    <h1>Websites for coaching institutes that bring in admission enquiries.</h1>
+    <p class="lead">Fast, mobile-friendly websites with an enquiry form and a WhatsApp button — so parents can reach you in one tap.</p>
+    <ul class="checks">
+      <li>Loads fast on phones</li>
+      <li>Enquiry form + WhatsApp</li>
+      <li>See a preview first</li>
+    </ul>
+    <div class="btns">
+      <a class="btn primary" href="#work">See a sample website</a>
+      <!-- CONFIG: WhatsApp number (country code, no +) -->
+      <a class="btn wa" href="https://wa.me/919328417001?text=Hi%20Nikhil%2C%20I%20run%20a%20coaching%20institute%20and%20would%20like%20a%20quote%20for%20a%20website." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+        Get a quote on WhatsApp
+      </a>
+    </div>
+    <!-- CONFIG: RESUME_SITE_URL = live URL of the résumé site -->
+    <p class="trust">Built by an AI/ML &amp; full-stack developer · 3 industry internships · <a href="resume/">View résumé</a></p>
+  </div>
+</header>
+
+<section class="soft" id="work">
+  <div class="wrap">
+    <p class="eyebrow">Work</p>
+    <h2>A sample coaching website</h2>
+    <p class="sub">Open it on your phone — this is what your parents and students would see.</p>
+
+    <article class="card feature">
+      <div class="shot"><img src="apex-screenshot.jpg" alt="Apex Academy sample website shown on a phone" width="390" height="780" loading="lazy"></div>
+      <div class="story">
+        <span class="badge">Sample project</span>
+        <h3>Apex Academy — sample coaching website</h3>
+        <h4>The problem</h4>
+        <p>Most coaching institutes get enquiries by word of mouth. Parents searching online find no website, or an old one that's hard to use on a phone.</p>
+        <h4>What I built</h4>
+        <ul>
+          <li>Courses &amp; batches (JEE, NEET, school tuition)</li>
+          <li>Results and faculty pages</li>
+          <li>Enquiry form and WhatsApp button</li>
+          <li>Google Map with directions</li>
+        </ul>
+        <h4>Why it matters</h4>
+        <p>Parents can check your courses and enquire in one tap — even late at night, from their phone.</p>
+        <div class="btns">
+          <!-- CONFIG: DEMO_SITE_URL = live URL of the Apex Academy demo -->
+          <a class="btn primary" href="apex-demo/" target="_blank" rel="noopener">Open the sample website</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="grid">
+      <article class="card">
+        <span class="badge">USAII Global AI Hackathon 2026 Finalist</span>
+        <h3>PulseNet — AI that spots supply shortages early</h3>
+        <p>An AI system that reads live disaster news and data, predicts which supplies may run short, and suggests what to do — with a person making the final call.</p>
+        <div class="tags"><span class="tag">AI agents</span><span class="tag">Web app</span><span class="tag">Dashboard</span></div>
+      </article>
+      <article class="card">
+        <h3>VoiceClone AI — natural voice from text</h3>
+        <p>A complete web app that learns a voice from a short sample and reads out any text in that voice. I built the AI, the server and the website.</p>
+        <div class="tags"><span class="tag">AI voice</span><span class="tag">Full-stack</span><span class="tag">Web app</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2>Simple, clear pricing</h2>
+    <p class="sub">Starting prices. You get a fixed quote after a free chat — no surprises.</p>
+    <div class="prices">
+      <article class="card price">
+        <h3>Single-page website</h3>
+        <p class="from">from</p>
+        <p class="amount">₹8,000</p>
+        <ul>
+          <li>One scrolling page</li>
+          <li>Courses, contact, map</li>
+          <li>WhatsApp button</li>
+        </ul>
+      </article>
+      <article class="card price pop">
+        <span class="badge blue">Recommended</span>
+        <h3>Coaching website (4–5 pages)</h3>
+        <p class="from">from</p>
+        <p class="amount">₹12,000</p>
+        <ul>
+          <li>Courses &amp; batches</li>
+          <li>Results &amp; faculty</li>
+          <li>Enquiry form + WhatsApp</li>
+        </ul>
+      </article>
+      <article class="card price">
+        <h3>Website + enquiry system</h3>
+        <p class="from">from</p>
+        <p class="amount">₹20,000</p>
+        <ul>
+          <li>Everything in the coaching website</li>
+          <li>Enquiries saved in one list</li>
+          <li>Instant alerts for new enquiries</li>
+        </ul>
+      </article>
+      <article class="card price">
+        <h3>Monthly care plan</h3>
+        <p class="from">from</p>
+        <p class="amount">₹1,500<small>/month</small></p>
+        <ul>
+          <li>Batch &amp; result updates</li>
+          <li>Backups</li>
+          <li>Small changes</li>
+        </ul>
+      </article>
+    </div>
+    <p class="own">Hosting is free — set up in your own account. Want a custom address like yourinstitute.in? That’s optional, bought in your name. You own everything.</p>
+  </div>
+</section>
+
+<section class="soft" id="process">
+  <div class="wrap">
+    <p class="eyebrow">Process</p>
+    <h2>How it works</h2>
+    <p class="sub">Four simple steps. You see the website before paying the balance.</p>
+    <ol class="steps">
+      <li class="card"><span class="num" aria-hidden="true"></span><h3>Free chat</h3><p>Tell me about your institute on WhatsApp or a call. I send a fixed quote.</p></li>
+      <li class="card"><span class="num" aria-hidden="true"></span><h3>Preview</h3><p>I build the site and share a live preview link. You check it before paying the balance.</p></li>
+      <li class="card"><span class="num" aria-hidden="true"></span><h3>2 rounds of changes</h3><p>Tell me what to change — text, photos, colours, batches.</p></li>
+      <li class="card"><span class="num" aria-hidden="true"></span><h3>Launch</h3><p>Your website goes live with free hosting, ready to share.</p></li>
+    </ol>
+    <p class="pay"><b>Payment:</b> 50% advance to start, 50% before launch.</p>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <p class="eyebrow">AI Services</p>
+    <h2>Save time with AI</h2>
+    <p class="sub">For institutes and small businesses that get many repeat questions. Quoted per project.</p>
+    <div class="ai">
+      <article class="card"><h3>Chatbots for WhatsApp or your website</h3><p>Answers common questions — fees, timings, batches — any time of day.</p></article>
+      <article class="card"><h3>Automatic enquiry follow-ups</h3><p>Sends a reply and reminder to every new enquiry, so no parent is forgotten.</p></article>
+      <article class="card"><h3>Ask-your-documents for teams</h3><p>Staff type a question and get answers from your own files, notes or policies.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details>
+        <summary>How long does it take?</summary>
+        <p>Preview in about 7 days; live in about 2 weeks including changes.</p>
+      </details>
+      <details>
+        <summary>Will I own the website?</summary>
+        <p>Yes. Hosting (and your domain, if you choose one) is in your name, and you get full access.</p>
+      </details>
+      <details>
+        <summary>Can I update batches and results later?</summary>
+        <p>Yes. Send me the changes on WhatsApp — or take the monthly care plan and I'll handle updates for you.</p>
+      </details>
+      <details>
+        <summary>Do I need any technical knowledge?</summary>
+        <p>No. Just tell me about your institute and share photos. I handle the rest.</p>
+      </details>
+      <details>
+        <summary>Why work with a student?</summary>
+        <p>Honest answer: you pay less than an agency for the same quality of work. I've built software at three companies, and you see a full preview before paying the balance — so there's little risk.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Let's talk about your institute</h2>
+      <p class="sub">Free chat, no obligation. Message me any way you like.</p>
+      <div class="btns">
+        <a class="btn wa" href="https://wa.me/919328417001?text=Hi%20Nikhil%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20talk%20about%20a%20website." target="_blank" rel="noopener">WhatsApp</a>
+        <!-- CONFIG: business email -->
+        <a class="btn primary" href="mailto:nikhil.developer369963@gmail.com?subject=Website%20enquiry">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/nikhilsharma3622" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <form class="card" id="quote-form" novalidate>
+      <h3>Get a quick quote</h3>
+      <label>Your name
+        <input type="text" name="name" autocomplete="name" required>
+      </label>
+      <label>Institute name
+        <input type="text" name="institute" autocomplete="organization" required>
+      </label>
+      <label>Phone number
+        <input type="tel" name="phone" id="q-phone" autocomplete="tel" inputmode="tel" placeholder="10-digit mobile number" required aria-describedby="q-phone-err">
+      </label>
+      <p class="field-error" id="q-phone-err"></p>
+      <button class="btn wa" type="submit">Send on WhatsApp</button>
+      <p class="hint" id="form-hint" aria-live="polite">Opens WhatsApp with your details filled in. Nothing is stored on this site.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Nikhil Sharma · Chennai, India · <a href="resume/">Résumé</a></footer>
+
+<a class="wa-float" href="https://wa.me/919328417001?text=Hi%20Nikhil%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20talk%20about%20a%20website." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+  // CONFIG: WhatsApp number (country code, no +)
+  var WA_NUMBER = "919328417001";
+  function normalisePhone(v) {
+    var d = String(v || "").replace(/\D/g, "");
+    if (d.length === 12 && d.indexOf("91") === 0) d = d.slice(2);
+    if (d.length === 11 && d.charAt(0) === "0") d = d.slice(1);
+    return d;
+  }
+  function setPhoneError(input, msg) {
+    document.getElementById("q-phone-err").textContent = msg || "";
+    if (msg) input.setAttribute("aria-invalid", "true"); else input.removeAttribute("aria-invalid");
+  }
+  document.getElementById("q-phone").addEventListener("input", function (e) {
+    if (e.target.getAttribute("aria-invalid") === "true" && /^[6-9]\d{9}$/.test(normalisePhone(e.target.value))) setPhoneError(e.target, "");
+  });
+  document.getElementById("quote-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = e.target, hint = document.getElementById("form-hint");
+    var el = f.elements, name = el["name"].value.trim(), inst = el["institute"].value.trim(), phone = normalisePhone(el["phone"].value);
+    if (!name || !inst || !el["phone"].value.trim()) {
+      hint.textContent = "Please fill in all three fields.";
+      (!name ? el["name"] : !inst ? el["institute"] : el["phone"]).focus();
+      return;
+    }
+    if (!/^[6-9]\d{9}$/.test(phone)) {
+      setPhoneError(el["phone"], "Please enter a valid 10-digit Indian mobile number.");
+      hint.textContent = "Please fix the phone number.";
+      el["phone"].focus();
+      return;
+    }
+    setPhoneError(el["phone"], "");
+    var msg = "Hi Nikhil, I'd like a quote for a website.\nName: " + name + "\nInstitute: " + inst + "\nPhone: +91 " + phone;
+    var url = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
+    var w = window.open(url, "_blank");
+    if (w) { w.opener = null; } else { window.location.href = url; }
+    hint.textContent = "Opening WhatsApp…";
+  });
+</script>
+</body>
+</html>

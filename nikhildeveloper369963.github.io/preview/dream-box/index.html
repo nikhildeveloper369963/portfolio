@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Students Dream Box Academy – website preview (unofficial)</title>
+  <meta name="description" content="Unofficial website preview made by Nikhil Sharma for Students Dream Box Academy, Nandivaram-Guduvancheri. Not the official website of the institute.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Students Dream Box Academy – website preview (unofficial)">
+  <meta property="og:description" content="Unofficial website preview made by Nikhil Sharma for Students Dream Box Academy, Nandivaram-Guduvancheri. Not the official website of the institute.">
+  <meta name="theme-color" content="#6d28d9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <!-- Preview site: title, description and robots are hard-coded above (not set by script). -->
+  <!-- All institute-specific content lives in config.js -->
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="preview-banner" id="preview-banner" role="note" hidden></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark" id="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name" id="brand-name"></span>
+      </a>
+      <nav class="header-actions" aria-label="Quick contact">
+        <a class="btn btn-outline btn-sm" id="header-call" href="#location">
+          <span class="js-icon" data-icon="phone"></span><span>Call</span>
+        </a>
+        <a class="btn btn-primary btn-sm" href="#enquire" data-focus-form>Enquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="hero-area" id="hero-area"></p>
+        <h1 id="hero-title"></h1>
+        <p class="hero-tagline" id="hero-tagline"></p>
+        <div class="hero-cta">
+          <a class="btn btn-accent btn-lg" href="#enquire" data-focus-form>Book a free demo class</a>
+          <a class="btn btn-wa btn-lg" id="hero-wa" href="#enquire" target="_blank" rel="noopener">
+            <span class="js-icon" data-icon="whatsapp"></span><span>WhatsApp us</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Highlights" id="highlights-section">
+      <ul class="container highlights-list" id="highlights"></ul>
+    </section>
+
+    <section class="section" id="courses" aria-labelledby="courses-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Programmes</p>
+          <h2 id="courses-title">Courses</h2>
+        </div>
+        <div class="grid grid-cards" id="courses-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="batches" aria-labelledby="batches-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Schedule</p>
+          <h2 id="batches-title">Batch timings</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="batch-table" id="batch-table">
+            <caption class="visually-hidden">Batch timings</caption>
+            <thead id="batch-head"></thead>
+            <tbody id="batch-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Results</p>
+          <h2 id="results-title">Our toppers</h2>
+        </div>
+        <div class="grid grid-people" id="results-list"></div>
+        <p class="section-note" id="results-note" hidden></p>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="faculty" aria-labelledby="faculty-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Teachers</p>
+          <h2 id="faculty-title">Meet our faculty</h2>
+        </div>
+        <div class="grid grid-people" id="faculty-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Why us</p>
+          <h2 id="why-title">Why choose us</h2>
+        </div>
+        <div class="grid grid-why" id="why-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="testimonials" aria-labelledby="testimonials-title" hidden>
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Testimonials</p>
+          <h2 id="testimonials-title">What parents &amp; students say</h2>
+        </div>
+        <div class="grid grid-cards" id="testimonials-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-form" id="enquire" aria-labelledby="enquire-title">
+      <div class="container form-layout">
+        <div class="form-intro">
+          <p class="eyebrow eyebrow-light">Free demo class</p>
+          <h2 id="enquire-title">Book a free demo class</h2>
+          <p>Fill in a few details. Tapping <strong>Send on WhatsApp</strong> opens WhatsApp with your message ready to send. Nothing is stored on this website.</p>
+          <ul class="form-points">
+            <li><span class="js-icon" data-icon="check"></span>Takes under a minute</li>
+            <li><span class="js-icon" data-icon="check"></span>We reply on WhatsApp</li>
+            <li><span class="js-icon" data-icon="check"></span>No obligation to join</li>
+          </ul>
+        </div>
+        <form class="enquiry-form" id="enquiry-form" novalidate>
+          <div class="field">
+            <label for="f-name">Student name <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+            <p class="field-error" id="f-name-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone">Parent phone <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" required aria-describedby="f-phone-err">
+            <p class="field-error" id="f-phone-err"></p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-class">Class <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-class" name="class" required aria-describedby="f-class-err"></select>
+              <p class="field-error" id="f-class-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-course">Course <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-course" name="course" required aria-describedby="f-course-err"></select>
+              <p class="field-error" id="f-course-err"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-msg">Message <span class="optional">(optional)</span></label>
+            <textarea id="f-msg" name="message" rows="3" placeholder="Preferred batch, questions, etc."></textarea>
+          </div>
+          <button class="btn btn-wa btn-lg btn-block" type="submit">
+            <span class="js-icon" data-icon="whatsapp"></span><span>Send on WhatsApp</span>
+          </button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-fine"><span class="req" aria-hidden="true">*</span> Required fields</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Visit us</p>
+          <h2 id="location-title">Location &amp; hours</h2>
+        </div>
+        <div class="location-layout">
+          <div class="map-wrap" id="map-wrap"></div>
+          <div class="info-card" id="contact-card"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner" id="footer"></div>
+  </footer>
+
+  <a class="wa-float" id="wa-float" href="#enquire" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <span class="js-icon" data-icon="whatsapp"></span>
+  </a>
+
+  <noscript>
+    <p class="noscript">Please enable JavaScript to view this website's details.</p>
+  </noscript>
+</body>
+</html>

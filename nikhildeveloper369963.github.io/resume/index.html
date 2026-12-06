@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikhil Sharma — AI/ML & Full-Stack Developer, Chennai</title>
+<meta name="description" content="Nikhil Sharma — AI/ML and full-stack developer in Chennai. Production RAG systems, computer vision, FastAPI, Next.js. Also builds websites for coaching institutes.">
+<meta property="og:title" content="Nikhil Sharma — AI/ML & Full-Stack Developer">
+<meta property="og:description" content="Production AI systems, full-stack apps, and websites that bring in enquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%231d4ed8%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22700%22%3EN%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== EDIT THESE (search for CONFIG in the HTML too) ===== */
+  :root{
+    --bg:#ffffff; --bg-soft:#f6f8fb; --ink:#0f172a; --muted:#5b6475;
+    --line:#e5e9f0; --accent:#1d4ed8; --accent-soft:#e8efff; --ok:#0f766e;
+    --radius:14px; --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  section{scroll-margin-top:64px}
+  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--accent);padding:8px 12px;border-radius:8px;z-index:50}
+  .skip:focus{left:8px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  section{padding:72px 0}
+  section.soft{background:var(--bg-soft)}
+  h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;letter-spacing:-.02em}
+  h2{font-size:clamp(1.5rem,3vw,1.9rem);letter-spacing:-.01em;margin-bottom:8px}
+  h3{font-size:1.08rem}
+  .eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  .lead{color:var(--muted);font-size:1.08rem;max-width:640px}
+  .sub{color:var(--muted);margin-bottom:32px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{font-weight:700;color:var(--ink)}
+  .brand span{color:var(--accent)}
+  .links{display:flex;gap:22px;font-size:.93rem}
+  .links a{color:var(--muted)}
+  .links a:hover{color:var(--ink);text-decoration:none}
+  @media(max-width:720px){.links{gap:16px;overflow-x:auto;font-size:.88rem;white-space:nowrap;margin-left:16px}}
+
+  /* buttons */
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--ink);background:#fff;transition:.15s}
+  .btn:hover{text-decoration:none;border-color:#c9d2e0}
+  @media (prefers-reduced-motion:no-preference){.btn:hover{transform:translateY(-1px)}}
+  .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .btn.primary:hover{background:#1e40af}
+  .btn.wa{background:#15803d;color:#fff;border-color:#15803d}
+
+  /* hero */
+  .hero{padding:88px 0 64px}
+  .loc{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;color:var(--muted);background:var(--bg-soft);border:1px solid var(--line);padding:6px 12px;border-radius:999px;margin-bottom:20px}
+  .dot{width:8px;height:8px;border-radius:50%;background:#16a34a}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
+  .stat{border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .stat b{display:block;font-size:1.5rem;letter-spacing:-.01em}
+  .stat span{color:var(--muted);font-size:.88rem}
+  @media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  /* experience */
+  .job{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+  .job:first-of-type{border-top:none}
+  .when{color:var(--muted);font-size:.9rem}
+  .role{color:var(--accent);font-weight:500;font-size:.95rem;margin:2px 0 8px}
+  .job ul{padding-left:18px;color:#334155}
+  .job li{margin:4px 0}
+  @media(max-width:720px){.job{grid-template-columns:1fr;gap:4px}}
+
+  /* projects */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px}
+  .card p{color:#334155;font-size:.95rem}
+  .badge{align-self:flex-start;font-size:.75rem;font-weight:600;background:#fef3c7;color:#92400e;padding:4px 10px;border-radius:999px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+  .tag{font-size:.76rem;background:var(--accent-soft);color:#1e3a8a;padding:4px 9px;border-radius:6px}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:860px){.skills{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.skills{grid-template-columns:1fr}}
+  .skills .card h3{font-size:.95rem}
+
+  /* edu + achievements */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:720px){.two{grid-template-columns:1fr}.band{padding:24px}}
+  .list{list-style:none}
+  .list li{padding:10px 0;border-top:1px solid var(--line);color:#334155}
+  .list li:first-child{border-top:none}
+
+  /* services band */
+  .band{background:linear-gradient(135deg,#eff4ff,#f0fdfa);border:1px solid var(--line);border-radius:18px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .band p{color:var(--muted);max-width:560px}
+
+  /* contact */
+  .contact{text-align:center}
+  .contact .btns{justify-content:center}
+  footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.85rem;text-align:center}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;width:54px;height:54px;border-radius:50%;background:#15803d;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.18);z-index:20}
+  .wa-float svg{width:28px;height:28px;fill:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a href="#top" class="brand">Nikhil<span>.</span></a>
+    <div class="links">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#websites">Websites</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span>Chennai, India · Open to internships &amp; freelance work</div>
+    <h1>Nikhil Sharma</h1>
+    <p class="eyebrow" style="margin-top:12px">AI/ML &amp; Full-Stack Developer</p>
+    <p class="lead">I build AI software for companies and full-stack web apps — and I make fast, clean websites for local businesses that turn visitors into enquiries.</p>
+    <div class="btns">
+      <a class="btn primary" href="Nikhil_Sharma_Resume.pdf" download>Download résumé</a>
+      <!-- CONFIG: business email -->
+      <a class="btn" href="mailto:nikhil.developer369963@gmail.com">Email me</a>
+      <!-- CONFIG: WhatsApp number (country code, no +) -->
+      <a class="btn wa" href="https://wa.me/919328417001?text=Hi%20Nikhil%2C%20I%20saw%20your%20website" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>Industry internships</span></div>
+      <div class="stat"><b>Finalist</b><span>USAII Global AI Hackathon 2026</span></div>
+      <div class="stat"><b>8.59</b><span>CGPA · B.Tech CSE, VIT Chennai</span></div>
+      <div class="stat"><b>170+</b><span>LeetCode DSA problems</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="soft" id="experience">
+  <div class="wrap">
+    <p class="eyebrow">Experience</p>
+    <h2>Where I've worked</h2>
+    <p class="sub">Hands-on work on real products, not just coursework.</p>
+
+    <div class="job">
+      <div class="when">2026 – Present<br>Chennai</div>
+      <div>
+        <h3>MIRAI Innovations</h3>
+        <div class="role">R&amp;D Intern — Generative AI / Computer Vision</div>
+        <ul>
+          <li>Researching AI virtual try-on (VTON/VTOFF) pipelines for fashion with diffusion models — garment extraction, preprocessing, dataset construction, pairing and inference.</li>
+          <li>Working with FASHN VTON v1.5 and diffusion-based generation on Indian fashion data, including fine-tuning.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">May 2026 – Present</div>
+      <div>
+        <h3>Choice TechLab Solutions Pvt. Ltd.</h3>
+        <div class="role">AI/ML Engineering Intern</div>
+        <ul>
+          <li>Built production AI systems with Python, FastAPI, LangChain, ChromaDB, HuggingFace embeddings, PostgreSQL and Docker.</li>
+          <li>Improved a RAG pipeline with AI guardrails, built multilingual workflows, and built an LLM-powered Resume Builder integrated with CHOICE HRMS (the company's HR software).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">2025 – 2026</div>
+      <div>
+        <h3>SK-Bit Software Solutions Pvt. Ltd.</h3>
+        <div class="role">Java Spring Boot Intern</div>
+        <ul>
+          <li>Developed backend services and REST APIs with Java and Spring Boot; implemented features, debugged and tested.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <p class="eyebrow">Projects</p>
+    <h2>Things I've built</h2>
+    <p class="sub">End-to-end systems — model, backend and interface.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="badge">USAII Global AI Hackathon 2026 Finalist</span>
+        <h3>PulseNet — AI Supply-Chain Risk Intelligence</h3>
+        <p>Agentic AI platform that predicts resource shortages from live disaster data using graph analytics, Monte Carlo simulation and human-in-the-loop decision support.</p>
+        <div class="tags"><span class="tag">LangGraph</span><span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span><span class="tag">Gemini</span></div>
+      </div>
+      <div class="card">
+        <h3>VisionInspect AI — Detection &amp; Description</h3>
+        <p>Combines YOLO11 and Qwen2.5-VL to detect, count and describe objects in images, with GPU inference and Docker deployment.</p>
+        <div class="tags"><span class="tag">YOLO11</span><span class="tag">Qwen2.5-VL</span><span class="tag">GPU inference</span><span class="tag">Docker</span></div>
+      </div>
+      <div class="card">
+        <h3>VoiceClone AI — Neural Voice Synthesis</h3>
+        <p>Full-stack voice cloning platform built on XTTS-v2 with a FastAPI backend and a Next.js interface.</p>
+        <div class="tags"><span class="tag">XTTS-v2</span><span class="tag">PyTorch</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">TypeScript</span></div>
+      </div>
+      <div class="card">
+        <h3>Lynis Privilege-Escalation Audit Module</h3>
+        <p>Custom security module for the Lynis framework that audits SUID/SGID binaries, capabilities, file permissions and sudoers, and produces a consolidated exposure score.</p>
+        <div class="tags"><span class="tag">Linux</span><span class="tag">Security</span><span class="tag">Lynis</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="skills">
+  <div class="wrap">
+    <p class="eyebrow">Skills</p>
+    <h2>What I work with</h2>
+    <p class="sub">Grouped by where I use them.</p>
+    <div class="skills">
+      <div class="card"><h3>AI / ML</h3><div class="tags"><span class="tag">PyTorch</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">RAG</span><span class="tag">LLMs</span><span class="tag">HuggingFace</span><span class="tag">Transformers</span><span class="tag">Diffusion</span><span class="tag">OpenCV</span><span class="tag">YOLO</span></div></div>
+      <div class="card"><h3>Backend</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Spring Boot</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST APIs</span></div></div>
+      <div class="card"><h3>Frontend</h3><div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Tailwind</span></div></div>
+      <div class="card"><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">C++</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">SQL</span></div></div>
+      <div class="card"><h3>Data &amp; DevOps</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">ChromaDB</span><span class="tag">Prisma</span><span class="tag">Docker</span><span class="tag">Linux</span><span class="tag">Git</span></div></div>
+      <div class="card"><h3>CS Fundamentals</h3><div class="tags"><span class="tag">DSA</span><span class="tag">OOP</span><span class="tag">DBMS</span><span class="tag">Operating Systems</span><span class="tag">Networks</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap two">
+    <div class="card">
+      <p class="eyebrow">Education</p>
+      <h2 style="font-size:1.1rem">Vellore Institute of Technology, Chennai</h2>
+      <p>B.Tech in Computer Science &amp; Engineering · Expected 2028</p>
+      <p><b>CGPA 8.59 / 10</b></p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Achievements</p>
+      <h2 style="font-size:1.1rem">Highlights</h2>
+      <ul class="list">
+        <li>Finalist — USAII Global AI Hackathon 2026</li>
+        <li>170+ LeetCode problems solved (Data Structures &amp; Algorithms)</li>
+        <li>Published a Qakbot + Cobalt Strike malware traffic analysis (Wireshark: IOCs, C2, beaconing)<!-- CONFIG: add blog link --></li>
+        <li>5 additional internship offers received (software, AI backend, data, Python, web)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="websites">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <p class="eyebrow">For coaching institutes &amp; local businesses</p>
+        <h2>Need a website that brings in enquiries?</h2>
+        <p>I build fast, mobile-friendly websites with enquiry forms and WhatsApp buttons — so parents and customers can reach you in one tap.</p>
+      </div>
+      <a class="btn primary" href="../">See my web work →</a>
+      <a class="btn wa" href="https://wa.me/919328417001?text=Hi%20Nikhil%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener">Get a quote on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="soft contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Let's talk</h2>
+    <p class="lead" style="margin:0 auto">Hiring for an internship, need an AI/ML or full-stack developer, or want a website for your business? Message me.</p>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/919328417001?text=Hi%20Nikhil%2C%20I%20saw%20your%20website" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn primary" href="mailto:nikhil.developer369963@gmail.com">Email</a>
+      <a class="btn" href="https://www.linkedin.com/in/nikhilsharma3622" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/nikhildeveloper369963" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 Nikhil Sharma · Chennai, India</footer>
+
+<a class="wa-float" href="https://wa.me/919328417001?text=Hi%20Nikhil%2C%20I%20saw%20your%20website" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+</body>
+</html>
